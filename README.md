@@ -2,9 +2,9 @@
 
 스타크래프트 리마스터 오리지널·브루드워 캠페인을 로그라이크 방식으로 즐기는 비공식 무료 모드입니다.
 
-## [공개 테스트 0.2 다운로드](https://github.com/mango-kr/starcraft-frontier/releases/tag/v0.2.0-beta.1)
+## [공개 테스트 0.2.1 다운로드](https://github.com/mango-kr/starcraft-frontier/releases/tag/v0.2.1-beta.1)
 
-1. `StarCraft_FRONTIER_0.2.zip` 다운로드
+1. `StarCraft_FRONTIER_0.2.1.zip` 다운로드
 2. 압축 풀기
 3. `Start_Campaign.exe` 실행 후 게임 시작
 
@@ -16,6 +16,7 @@ Windows 64비트, 스타크래프트 리마스터 한국어 1.23.10.13515 싱글
 - 위험 계약, 보급 보상, 점점 강해지는 추가 적 공세
 - 증강 선택창과 실행기 개편
 - 경험치 표시 영역 클릭으로 보유 증강 및 누적 능력치 확인
+- 보유 특수 증강을 클릭하면 세부 효과와 현재·최대 강화량 확인
 
 ## 버그 제보 / 개선 건의
 종족, 미션, 증강과 발생 상황을 함께 알려주시기 바랍니다.
