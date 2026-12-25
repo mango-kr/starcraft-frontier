@@ -2,9 +2,9 @@
 
 스타크래프트 리마스터 오리지널·브루드워 캠페인을 로그라이크 방식으로 즐기는 비공식 무료 모드입니다.
 
-## [공개 테스트 0.2.5 다운로드](https://github.com/mango-kr/starcraft-frontier/releases/tag/v0.2.5-beta.1)
+## [공개 테스트 0.2.6 다운로드](https://github.com/mango-kr/starcraft-frontier/releases/tag/v0.2.6-beta.1)
 
-1. `StarCraft_FRONTIER_0.2.5_TEST.zip` 다운로드
+1. `StarCraft_FRONTIER_0.2.6_TEST.zip` 다운로드
 2. 압축 풀기
 3. `Start_Campaign.exe` 실행 후 게임 시작
 
