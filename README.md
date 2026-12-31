@@ -5,7 +5,7 @@
 ## [최신 공개 테스트 릴리스](https://github.com/mango-kr/starcraft-frontier/releases/latest)
 
 1. 게임과 실행기를 닫고 기존 `sc1/frontier_data` 폴더를 통째로 백업하세요. 외부 기록은 기본 `.sqlite3`와 짝이 되는 `_frontier.sqlite3`를 함께 보관하세요.
-2. [0.9.17 공개 테스트](https://github.com/mango-kr/starcraft-frontier/releases/tag/v0.9.17)에서 `StarCraft_FRONTIER_0.9.17.zip`과 `SHA256SUMS.txt`를 받으세요. GitHub의 자동 생성 Source code는 실행판이 아닙니다.
+2. [0.9.18 공개 테스트](https://github.com/mango-kr/starcraft-frontier/releases/tag/v0.9.18)에서 `StarCraft_FRONTIER_0.9.18.zip`과 `SHA256SUMS.txt`를 받으세요. GitHub의 자동 생성 Source code는 실행판이 아닙니다.
 3. ZIP을 비어 있는 **새 폴더**에 모두 풀고 `Start_Campaign.exe`를 실행하세요.
 4. 게임 경로를 확인하세요. **같은 게임 경로에서 설치하거나 업데이트하면 기존 패치가 교체됩니다.** 기존 패치를 유지하려면 별도 게임 설치 경로를 사용하세요.
 
@@ -37,6 +37,8 @@ Windows 64비트, 스타크래프트 리마스터 한국어 1.23.10.13515 싱글
 개편: 망고(MANGO). Blizzard의 공식 제품이 아닌 비공식 팬 모드입니다.
 
 ## 업데이트 내역
+
+- **[0.9.18](https://github.com/mango-kr/starcraft-frontier/releases/tag/v0.9.18)** (2027-01-01) 히드라리스크 부식성 독낭(337)의 기본 가시 발사체와 3초 독 피해·시너지를 유지한 채 48% 축소 플레이그 착탄 연출을 안전 경로로 복구했습니다. 재플레이 임무 정산 순서·저장 응답 복구·잠금 경합 대기를 보강하고, 증강 선택의 마지막 카드 요약 보존과 빈 응답 래치 방지를 반영했습니다. 오프라인 통합 빌드·회귀·내장 실행 환경 검사를 통과했으며, 실게임·FPS는 공개 테스트에서 확인 중입니다. 캠페인 진행 정지(테란 7·브루드워 프로토스 5) 및 FPS 추가 개발은 후속 버전으로 보류했습니다.
 
 - **[0.9.17](https://github.com/mango-kr/starcraft-frontier/releases/tag/v0.9.17)** (2026-12-31) 부식성 독낭 100% 전용 연출을 잠시 제외하고 3초 독 피해를 유지했습니다. 여러 증강의 후속 공격과 발키리 연사를 보완했습니다. 삼중 야마토의 수동 미사일 3발과 기본 비용 50을 적용하고 핵탄 저격 등 중복 연출 처리를 줄였습니다. 자동 회귀 검사와 63개 임무 모의 진행을 통과했습니다. 실게임·FPS와 제보 증상 해결 여부는 미확인입니다.
 
