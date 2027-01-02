@@ -57,22 +57,22 @@ Windows 64비트, 스타크래프트 리마스터 한국어 1.23.10.13515 싱글
 - **[0.9.5](https://github.com/mango-kr/starcraft-frontier/releases/tag/v0.9.5)** (2026-12-27): 정예 처치 보상 알림 누락 수정, 저그 초반(1~5레벨) 증강 쏠림 완화, 정보창 접기/펴기와 대사 생략 ON/OFF를 하단 기능 바로 통합했습니다.
 - **[0.9.4](https://github.com/mango-kr/starcraft-frontier/releases/tag/v0.9.4)** (2026-12-27): 커세어 신규 광자탄·히드라 관통 가시 그래픽, 다크아콘 공격 기능, EMP 연출 및 방어 건물 증강을 개편했습니다. 정예 영웅 등장 확대, 공세 지원 유닛 누적 개선, 광물 배치 보완, 승리 대사 단축 옵션 및 설치·리소스 검사 오류 수정을 반영했습니다.
 
-- **0.9.3**: 리트 시 재추첨, 뮤탈 분열 산성탄 처리 오류, 602/611 공세 충돌 방지, 보급 숫자키 중복 입력 및 설치·기록 복구 안정성 개선.
-- **0.9.2**: 다크아콘·아콘·질럿·캐리어·셔틀 증강 개편, 141개 카드 코드 점검, 기본 연구·업그레이드 해금 보완, 흡혈·보급 오류 수정, 정보창 접기/펼치기 및 배속·설명 잘림 개선.
-- **0.9.1**: 캠페인 진입 정지 수정, 배속 5단계 안정화, 상단 HUD 균일 간격 적용. 0.9 배포는 중단 상태이며 최신 버전을 이용해 주세요.
-- **0.9**: 난이도 4단계, 위험계약 보상 다양화, 선택창 및 미션 전환 안정성 개선.
-- **0.8**: HUD 위치 및 공세 타이머 개선, 주요 전투 이펙트 탄착·크기 정리, 증강 선택 편향 완화, 일부 미션 미네랄 이동 경로 수정.
-- **0.7**: 적 체력 성장 속도 완화, 공격력 성장 조정 및 실제 강화 공격력 툴팁 표시 개선. 공세 물량·간격 유지.
-- **0.6**: 기지 없는 미션의 공세 생성·타이머 오류 수정, 추격 공세 물량 증가, 스톰 범위 확대와 아군 피해 면역, 방어 건물 5종 증강 개선.
-- **0.5**: 적 성장 상한, 시즈 변신 체력, 정예 처치 경험치, 증강·보급 선택 오류, 스카우트 분신 보급 누수 수정 및 브루드워 저그 첫 미션 추가 추격 공세 제외.
-- **0.4**: 적 성장과 공세 밸런스 개편, 중복 증강 통합, 공세 타이머·레벨업 연출·보급 숫자키 선택 개선.
-- **0.3**: 특수 증강 19종 추가, 공격 연출 및 시즈 모드 이동·정보창 오류 개선.
-- **0.2.6**: 미션 목표·승리 판정과 에너지 소비량 표시 개선.
-- **0.2.5**: 에너지 소모 감소 및 증강 선택창 오류 개선.
-- **0.2.4**: 캠페인 기록 이전, 역병·리콜·러커 증강 개선.
-- **0.2.3**: 증강 선택창, 2회차·비밀 미션, 성장 밸런스 개선.
-- **0.2.2**: 미션 종료·증강 선택·보상 복구 개선.
-- **0.2.1**: 보유 특수 증강 상세 정보 기능 추가.
-- **0.2 및 0.1**: 초기 공개 테스트.
+- **[0.9.3](https://github.com/mango-kr/starcraft-frontier/releases/tag/v0.9.3)** (2026-12-27): 리트 시 재추첨, 뮤탈 분열 산성탄 처리 오류, 602/611 공세 충돌 방지, 보급 숫자키 중복 입력 및 설치·기록 복구 안정성 개선.
+- **[0.9.2](https://github.com/mango-kr/starcraft-frontier/releases/tag/v0.9.2)** (2026-12-27): 다크아콘·아콘·질럿·캐리어·셔틀 증강 개편, 141개 카드 코드 점검, 기본 연구·업그레이드 해금 보완, 흡혈·보급 오류 수정, 정보창 접기/펼치기 및 배속·설명 잘림 개선.
+- **[0.9.1](https://github.com/mango-kr/starcraft-frontier/releases/tag/v0.9.1)** (2026-12-27): 캠페인 진입 정지 수정, 배속 5단계 안정화, 상단 HUD 균일 간격 적용.
+- **[0.9](https://github.com/mango-kr/starcraft-frontier/releases/tag/v0.9)** (2026-12-27): 난이도 4단계, 위험계약 보상 다양화, 선택창 및 미션 전환 안정성 개선. *(임시 배포 중단 — 최신 버전 이용 권장)*
+- **[0.8](https://github.com/mango-kr/starcraft-frontier/releases/tag/v0.8)** (2026-12-26): HUD 위치 및 공세 타이머 개선, 주요 전투 이펙트 탄착·크기 정리, 증강 선택 편향 완화, 일부 미션 미네랄 이동 경로 수정.
+- **[0.7](https://github.com/mango-kr/starcraft-frontier/releases/tag/v0.7)** (2026-12-26): 적 체력 성장 속도 완화, 공격력 성장 조정 및 실제 강화 공격력 툴팁 표시 개선. 공세 물량·간격 유지.
+- **[0.6](https://github.com/mango-kr/starcraft-frontier/releases/tag/v0.6)** (2026-12-26): 기지 없는 미션의 공세 생성·타이머 오류 수정, 추격 공세 물량 증가, 스톰 범위 확대와 아군 피해 면역, 방어 건물 5종 증강 개선.
+- **[0.5](https://github.com/mango-kr/starcraft-frontier/releases/tag/v0.5)** (2026-12-26): 적 성장 상한, 시즈 변신 체력, 정예 처치 경험치, 증강·보급 선택 오류, 스카우트 분신 보급 누수 수정 및 브루드워 저그 첫 미션 추가 추격 공세 제외.
+- **[0.4](https://github.com/mango-kr/starcraft-frontier/releases/tag/v0.4)** (2026-12-26): 적 성장과 공세 밸런스 개편, 중복 증강 통합, 공세 타이머·레벨업 연출·보급 숫자키 선택 개선.
+- **[0.3](https://github.com/mango-kr/starcraft-frontier/releases/tag/v0.3)** (2026-12-26): 특수 증강 19종 추가, 공격 연출 및 시즈 모드 이동·정보창 오류 개선.
+- **[0.2.6](https://github.com/mango-kr/starcraft-frontier/releases/tag/v0.2.6-beta.1)** (2026-12-25): 미션 목표·승리 판정과 에너지 소비량 표시 개선.
+- **[0.2.5](https://github.com/mango-kr/starcraft-frontier/releases/tag/v0.2.5-beta.1)** (2026-12-25): 에너지 소모 감소 및 증강 선택창 오류 개선.
+- **[0.2.4](https://github.com/mango-kr/starcraft-frontier/releases/tag/v0.2.4-beta.1)** (2026-12-25): 캠페인 기록 이전, 역병·리콜·러커 증강 개선.
+- **[0.2.3](https://github.com/mango-kr/starcraft-frontier/releases/tag/v0.2.3-beta.1)** (2026-12-25): 증강 선택창, 2회차·비밀 미션, 성장 밸런스 개선.
+- **[0.2.2](https://github.com/mango-kr/starcraft-frontier/releases/tag/v0.2.2-beta.1)** (2026-12-25): 미션 종료·증강 선택·보상 복구 개선.
+- **[0.2.1](https://github.com/mango-kr/starcraft-frontier/releases/tag/v0.2.1-beta.1)** (2026-12-25): 보유 특수 증강 상세 정보 기능 추가.
+- **[0.2](https://github.com/mango-kr/starcraft-frontier/releases/tag/v0.2.0-beta.1)** (2026-12-25) / **[0.1](https://github.com/mango-kr/starcraft-frontier/releases/tag/v0.1.0-beta.1)** (2026-12-24): 초기 공개 테스트.
 
 이전 0.2 이하 ZIP 배포는 종료했습니다. 최신 공개 테스트를 권장하며, 변경 이력과 이전 버전은 [릴리스 목록](https://github.com/mango-kr/starcraft-frontier/releases)에서 확인할 수 있습니다.
